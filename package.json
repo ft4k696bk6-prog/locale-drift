@@ -1,0 +1,15 @@
+{
+  "name": "locale-drift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Review JSON translation coverage and source changes in CI",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": "./index.js",
+  "bin": { "locale-drift": "./bin/locale-drift.js" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node ./bin/locale-drift.js check example/source.json example/fr.json --baseline example/baseline.json"
+  },
+  "license": "MIT"
+}
