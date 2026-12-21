@@ -56,4 +56,10 @@ const issues = check(
 
 [Input format, diagnostics and CI](docs.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
 
-The idea grew out of translation checks for my bilingual portfolio. This implementation works with ordinary JSON and includes synthetic examples.
+## A real review question
+
+Consider the workload calculator on my portfolio in [Polish](https://bernecki.dev/cyfrowi-pracownicy) and [English](https://bernecki.dev/en/services/digital-employees). It asks how many minutes a reviewer spends on one task. If the source changes from minutes per task to hours per week, the translation can still be present, use the same key and pass every placeholder check.
+
+Use a source snapshot to flag the change. Before accepting the new baseline, check the label, the unit in the result and the question prepared for the chat. Run both versions with the same example. For a hundred cases a month, cutting the review from nine to three minutes per case should give ten hours saved in both languages.
+
+That last check belongs in an application test. This tool compares JSON files and leaves the meaning of the change to a reviewer. The examples in this repository use synthetic data.
